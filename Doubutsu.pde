@@ -1,6 +1,6 @@
 final int SQUARESIZE = 100;
-Board board;
 KomaList komaList;
+Board board;
 
 void setup() {
   surface.setSize(6*SQUARESIZE, 4*SQUARESIZE);
